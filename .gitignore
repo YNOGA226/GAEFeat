@@ -1,0 +1,25 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Local data, checkpoints, and generated artifacts.
+data/HPatch/
+data/MegaDepth/
+data/coco_20k/
+data/robot_dataset/
+data/robot_raw_poses/
+data/demo_video.mp4
+weights/
+weights_official/
+trained_weights/
+outputs/
+output/
+training_logs/
+visualize/
+issues/
+
+# Optional local third-party checkouts.
+third_party/

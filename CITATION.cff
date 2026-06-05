@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: GAEFeat
+message: If you use or reference this project, please cite it using this metadata.
+type: software
+authors:
+  - name: YNOGA226
+repository-code: "https://github.com/YNOGA226/GAEFeat"
+date-released: "2026-04-21"
+license: MIT
+abstract: "A geometry-aware local feature matching project for robust image correspondence."
